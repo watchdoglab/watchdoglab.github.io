@@ -15,7 +15,7 @@ export function Nav() {
         <div className="nav-cta">
           <ThemeToggle />
           <a className="btn sm ghost" href={ORG}>GitHub</a>
-          <Link className="btn sm blue" href="/#products">Products</Link>
+          <Link className="btn sm blue" href="/#install">Install</Link>
         </div>
       </div>
     </header>
@@ -105,7 +105,6 @@ export function Footer() {
         <div>
           <div className="eyebrow">Lab</div>
           <ul>
-            <li><Link href="/#philosophy">Philosophy</Link></li>
             <li><a href={ORG}>GitHub</a></li>
             <li><a href={`${REPO}/issues`}>Issues</a></li>
             <li><a href={SPONSORS}>Sponsor</a></li>
